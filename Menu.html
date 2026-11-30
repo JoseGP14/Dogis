@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+
+    <head>
+
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="perros lindos">
+
+        <title>Dogis - Menú</title>
+        <link rel="icon" href="/IMG/icono.png" type="image/png">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+        <link rel="stylesheet" href="/CSS/estilo.css">
+
+
+        
+    </head>
+
+    <body>
+
+        <header class="header">
+
+            <img src="/IMG/icono.png" alt="logo de sitio" id="iconoH">
+
+            <nav>
+
+                <button id="extra-btn" class="Hamburguesa-menu" type="button">
+                    ☰
+                </button>
+
+                <ul id="menu-principal">
+
+                    <li><a href="index.html">INICIO</a></li>
+                    <li><a href="Menu.html">MENÚ</a></li>
+                    <li><a href="nosotros.html">NOSOTROS</a></li>
+                    <li><a href="contacto.html">CONTACTO</a></li>
+
+                </ul>
+
+            </nav>
+
+        </header>
+
+        <main>
+
+            <br>
+
+                 <!--Audio de ambiente-->
+
+            <audio Id="Ambiente" loop>
+                <source src="audios/ambiente.mp3">
+            </audio>
+
+            <button type="button" id="Ambiente-btn" class="control-video">
+             MUSICA
+            </button>
+
+            <section class="Presentacion">
+
+                <h1>Bienvenidos a Dogis</h1>
+                <p>En este sitio web encontrarás información sobre los perros más lindos del mundo, 
+                    aquí quizás conozcas a tu mejor amigo peludo, y si no lo conoces, te ayudaremos a encontrarlo.</p>
+
+            </section>
+ 
+
+            <section class="container mascotas-grid" aria-label="Mascotas disponibles">
+
+               <div id="react-menu"></div>
+
+            </section>
+
+            <canvas id="sello-amigos" width="140" height="140" aria-label="Sello Nuevos Amigos"></canvas>
+
+           <section id="MasAmigos" class="container mascotas-grid" aria-label="Más mascotas">
+                <div class="row g-4">
+                    <!-- Aquí se agregan las tarjetas desde JavaScript -->
+                </div>
+            </section>
+
+            <section class="container my-5">
+                <h2 class="text-center">Mascotas por tamaño</h2>
+                <canvas id="grafico-mascotas" height="120"></canvas>
+            </section>
+
+            
+
+        </main>
+
+        <footer>
+
+            <p>© 2026 Dogis. Todos los derechos reservados.</p>
+
+            <ul>
+
+                <li><a href="#">Política de privacidad</a></li>
+                <li><a href="#">Términos de servicio</a></li>
+                <li><a href="#">Contacto</a></li>
+
+            </ul>
+
+        </footer>
+
+           <div class="modal fade" id="modalProducto" tabindex="-1" aria-labelledby="modal-titulo" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="modal-titulo">Producto</h5>
+
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                        </div>
+                     <div class="modal-body" id="modal-texto">Detalle del producto</div>
+                    </div>
+               </div>
+            </div>
+
+         <!--Se coloca el script de jQuery y el script principal-->
+
+        <script src="https://cdn.jsdelivr.net/npm/chart.js@4.6.1"></script>
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="/js/app.js" defer></script>
+        <script src="/js/jquery.js" defer></script>
+        <script type="module" src="/src/mainMenu.jsx"></script>
+
+    </body>
+
+
+</html>

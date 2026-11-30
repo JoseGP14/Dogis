@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+
+    <head>
+
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="perros lindos">
+
+        <title>Dogis</title>
+        <link rel="icon" href="IMG/icono.png" type="image/png">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="CSS/estilo.css">
+
+
+        
+    </head>
+
+    <body>
+
+        <header class="header">
+
+            <img src="IMG/icono.png" alt="logo de sitio" id="iconoH">
+
+            <nav>
+
+                <button id="extra-btn" class="Hamburguesa-menu" type="button">
+                    ☰
+                </button>
+
+                <ul id="menu-principal">
+
+                    <li><a href="index.html">INICIO</a></li>
+                    <li><a href="Menu.html">MENÚ</a></li>
+                    <li><a href="nosotros.html">NOSOTROS</a></li>
+                    <li><a href="contacto.html">CONTACTO</a></li>
+
+                </ul>
+
+            </nav>
+
+        </header>
+
+        <main>
+
+            <section class="Presentacion">
+
+                <h1>Contacto</h1>
+                <p>¿Quieres adoptar, conocer más sobre nuestros perros o recibir información sobre cuidados y bienestar animal? Nos encanta ayudarte. Completa el formulario y te responderemos lo antes posible.</p>
+
+            </section>
+
+            <section class="contacto-layout">
+
+                <div class="form-card">
+                    <h2>Envíanos un mensaje</h2>
+
+                   <form class="formulario-contacto" id="Formulario-de-contacto" novalidate>
+
+                        <div class="campo">
+                            <label for="nombre" class="form-label">Nombre:</label>
+                            <input type="text" class="form-control" id="nombre" name="nombre" required>
+                            <div class="invalid-feedback">Escribe tu nombre.</div>
+                        </div>
+
+                        <div class="campo">
+                            <label for="correo" class="form-label">Correo electrónico:</label>
+                            <input type="email" class="form-control" id="correo" name="correo" required>
+                            <div class="invalid-feedback">Escribe un correo válido.</div>
+                        </div>
+
+                        <div class="campo">
+                            <label for="telefono" class="form-label">Teléfono:</label>
+                            <input type="tel" class="form-control" id="telefono" name="telefono" required>
+                        </div>
+
+                        <div class="campo">
+                            <label for="asunto" class="form-label">Asunto:</label>
+                            <select class="form-select" id="asunto" name="asunto" required>
+                                <option value="">Selecciona una opción</option>
+                                <option value="adopcion">Adopción</option>
+                                <option value="informacion">Información</option>
+                                <option value="donacion">Donación</option>
+                                <option value="otro">Otro</option>
+                            </select>
+                        </div>
+
+                        <!-- Este campo adicional se muestra al seleccionar "Adopción". -->
+                        <div id="campo-mascota" class="campo-mascota">
+                            <label for="mascota" class="form-label">¿Qué mascota te interesa adoptar?</label>
+                            <input type="text" class="form-control" id="mascota" name="mascota"
+                                placeholder="Nombre de la mascota">
+                        </div>
+
+                        <fieldset class="preferencia-contacto">
+                            <legend>¿Cómo prefieres que te contactemos?</legend>
+
+                            <div class="opcion-radio">
+                                <input type="radio" id="contacto-correo" name="metodo-contacto" value="correo" required>
+                                <label for="contacto-correo" class="form-label">Por correo electrónico</label>
+                            </div>
+
+                            <div class="opcion-radio">
+                                <input type="radio" id="contacto-telefono" name="metodo-contacto" value="telefono">
+                                <label for="contacto-telefono" class="form-label">Por teléfono</label>
+                            </div>
+
+                            <div class="opcion-radio">
+                                <input type="radio" id="contacto-whatsapp" name="metodo-contacto" value="whatsapp">
+                                <label for="contacto-whatsapp" class="form-label">Por WhatsApp</label>
+                            </div>
+                        </fieldset>
+
+                        <div class="campo">
+                            <label for="mensaje" class="form-label">Mensaje:</label>
+                            <textarea class="form-control" id="mensaje" name="mensaje" rows="5" required></textarea>
+                            <div class="invalid-feedback">Escribe tu mensaje.</div>
+                        </div>
+
+                        <button type="submit" id="boton-enviar">Enviar</button>
+
+                        <p id="mensaje-final"><b></b></p>
+
+                    </form>
+
+                </div>
+
+                <aside class="info-contactos">
+                    <h2>Información de contacto</h2>
+
+                    <div class="contacto-item">
+                        <h3>Teléfonos</h3>
+                        <p>+507 6677-8899</p>
+                        <p>+507 3988-2244</p>
+                        <p>+507 6543-1100</p>
+                    </div>
+
+                    <div class="contacto-item">
+                        <h3>Dirección</h3>
+                        <p>Av. Central, Urbanización El Cangrejo, Ciudad de Panamá, Panamá.</p>
+                    </div>
+
+                    <div class="contacto-item">
+                        <h3>Correo electrónico</h3>
+                        <p>hola@dogis.com.pa</p>
+                    </div>
+
+                    <div class="contacto-item">
+                        <h3>Horario de atención</h3>
+                        <p>Lunes a sábado: 8:00 a.m. a 6:00 p.m.</p>
+                    </div>
+                </aside>
+
+            </section>
+
+        </main>
+
+
+        <footer>
+
+            <p>© 2026 Dogis. Todos los derechos reservados.</p>
+
+            <ul>
+
+                <li><a href="#">Política de privacidad</a></li>
+                <li><a href="#">Términos de servicio</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+
+            </ul>
+
+        </footer>
+
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="js/app.js"></script>
+
+
+    </body>

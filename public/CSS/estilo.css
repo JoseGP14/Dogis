@@ -1,0 +1,552 @@
+*{
+    font-family: times new roman;
+    
+}
+
+body {
+    line-height: 1.6;
+}
+
+/*variables de color*/
+:root {
+    --color-fondo: #fa982f3d;
+    --color-titulos: #673e13;
+    --color-subtitulos: #ffb567;
+    --color-descripcion: #956736;
+    --color-texto: #000000;
+    --color-fondo2: #fcffb0;
+    --color-texto2: #ffffff;
+    --color-mensaje: #00ff26;
+    --color-resaltado: #0062ff;
+    --color-shawdow: rgb(255, 125, 38);
+}
+
+.error {
+    color: red;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.exito {
+    color: green;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+
+
+/* Encabezado y navegación */
+
+.Hamburguesa-menu{
+    display: none;
+    background-color: transparent;
+    border: none;
+    flex-direction: column;
+    cursor: pointer;
+    font-size: 28px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    padding: 10px;
+    background-color:var(--color-fondo);
+    border: solid black;
+}
+
+.header nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.header a:hover {
+    color: var(--color-subtitulos);
+    border-radius: 5px;
+}
+
+.header a {
+    text-decoration: none;
+    color: var(--color-titulos);
+}
+
+
+
+#iconoH {
+    width: 90px;
+    height: auto;
+    padding: 10px;
+}
+
+
+
+/*Formato de el contenido para todas las paginas*/
+
+
+
+.Presentacion {
+    text-align: center;
+    font-size: 40px;
+    padding: 20px;
+}
+
+.Presentacion h1 {
+    color: var(--color-titulos);
+    font-size: 70px;
+    margin-bottom: 20px;
+}
+
+.Presentacion p {
+    max-width: 1100px;
+    margin: 0 auto;
+    font-size: 24px;
+    color: var(--color-texto);
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(220px, 1fr));
+    gap: 25px;
+    margin: 30px auto;
+    max-width: 1200px;
+    padding: 0 20px;
+}
+
+.info-card {
+    background-color: var(--color-fondo2);
+    border: solid rgb(95, 52, 1);
+    border-radius: 18px;
+    padding: 25px 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+}
+
+.info-card h3 {
+    color: var(--color-titulos);
+    font-size: 28px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.info-card p {
+    color: var(--color-texto);
+    font-size: 20px;
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+.info-list {
+    text-align: left;
+    color: var(--color-descripcion);
+    font-size: 20px;
+    padding-left: 20px;
+    line-height: 1.8;
+}
+
+/* Tarjetas de mascotas */
+
+/* Tarjetas de mascotas */
+
+.mascotas-grid {
+    display: block;
+    width: 100%;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* Espacio entre las columnas */
+.mascotas-grid .row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* Columnas Bootstrap */
+.mascotas-grid article {
+    min-width: 0;
+}
+
+/* Tarjetas */
+.tarjeta-mascota {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 0;
+    background-color: var(--color-fondo2);
+    border: solid rgb(95, 52, 1);
+    border-radius: 18px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    color: var(--color-texto);
+    overflow: hidden;
+}
+
+/* Título de cada mascota */
+.tarjeta-mascota h2 {
+    margin: 0;
+    padding: 20px 10px 15px;
+    color: var(--color-titulos);
+    font-size: 30px;
+    word-break: normal;
+}
+
+/* Imágenes */
+.tarjeta-mascota img {
+    display: block;
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Contenido de las tarjetas */
+.tarjeta-mascota .card-body {
+    padding: 20px;
+}
+
+/* Descripción */
+.tarjeta-mascota p {
+    text-align: center;
+    color: var(--color-texto);
+    font-size: 18px;
+}
+
+/* Lista de características */
+.tarjeta-mascota ul {
+    text-align: left;
+    color: var(--color-descripcion);
+    font-size: 17px;
+    list-style: none;
+    padding: 0;
+}
+
+#sello-amigos {
+    display: block;
+    margin: 25px auto;
+}
+
+.Proposito {
+    display: flex;
+    justify-content: space-around;
+    border: solid rgb(95, 52, 1);
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px 0px;
+    gap: 10px;
+    background-color: var(--color-fondo2);
+}
+
+.contacto-layout {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 30px auto;
+    max-width: 1200px;
+    padding: 0 20px;
+    align-items: flex-start;
+}
+
+
+/* Formulario de contacto y sección de información de contacto */
+
+.form-card,
+.info-contactos {
+    background-color: var(--color-fondo2);
+    border: solid rgb(95, 52, 1);
+    border-radius: 18px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+    padding: 30px 25px;
+}
+
+.form-card {
+    flex: 1.3;
+}
+
+.info-contactos {
+    flex: 0.9;
+}
+
+.form-card h2,
+.info-contactos h2 {
+    color: var(--color-titulos);
+    font-size: 32px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.formulario-contacto {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.campo-mascota {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.formulario-contacto label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    color: var(--color-titulos);
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.formulario-contacto input,
+.formulario-contacto textarea {
+    border: 1.5px solid #d18b42;
+    border-radius: 10px;
+    padding: 12px 14px;
+    font-size: 16px;
+    color: var(--color-texto);
+    background-color: #fffdf7;
+}
+
+.formulario-contacto input:hover,
+.formulario-contacto textarea:hover {
+    background-color:var(--color-fondo);
+    border-color: var(--color-titulos);
+    box-shadow: 0 0 8px rgb(255, 240, 101);
+}
+
+.preferencia-contacto,
+.opcion-radio {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-top: 10px;
+}
+
+select:hover {
+    background-color:var(--color-fondo);
+    border-color: var(--color-titulos);
+    box-shadow: 0 0 8px rgb(255, 240, 101);
+}
+
+select {
+    border: 1.5px solid #d18b42;
+    border-radius: 10px;
+    padding: 12px 14px;
+    font-size: 16px;
+    color: var(--color-texto);
+    background-color: #fffdf7;
+}
+
+legend {
+    color: var(--color-titulos);
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+fieldset{
+    border : none;
+}
+
+.formulario-contacto input:focus,
+.formulario-contacto textarea:focus {
+    outline: none;
+    border-color: var(--color-titulos);
+    box-shadow: 0 0 8px rgba(103, 62, 19, 0.4);
+    background-color: #fff8e8;
+}
+
+.formulario-contacto textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+
+#boton-enviar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background-color: var(--color-titulos);
+    color: var(--color-texto2);
+    border: none;
+    border-radius: 10px;
+    padding: 14px 18px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#boton-enviar.enviando::after {
+    content: "";
+    width: 16px;
+    height: 16px;
+    border: 2px solid currentColor;
+    border-right-color: transparent;
+    border-radius: 50%;
+    animation: girar-indicador 0.7s linear infinite;
+}
+
+@keyframes girar-indicador {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #boton-enviar.enviando::after {
+        animation: none;
+    }
+}
+
+.formulario-contacto button:hover {
+    background-color: var(--color-descripcion);
+}
+
+
+.formulario-mensaje-final {
+    color: var(--color-texto3);
+    font-size: 18px;
+
+}
+
+
+.contacto-item {
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid rgba(103, 62, 19, 0.3);
+}
+
+.contacto-item:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.contacto-item h3 {
+    color: var(--color-titulos);
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.contacto-item p.resaltado {
+    color: var(--color-resaltado);
+}
+
+.contacto-item p {
+    color: var(--color-texto);
+    font-size: 18px;
+    margin: 6px 0;
+}
+
+.Contactos {
+    display: flex;
+    width: 100%;
+    justify-content: space-around;
+    margin: 20px 0px;
+}
+
+.Contactos aside{
+    border: solid rgb(95, 52, 1);
+    border-radius: 30px;
+    width: 30%;
+    justify-content: center;
+    text-align: center;
+}
+
+.Contactos aside h1 {
+    color: var(--color-titulos);
+    font-size: 30px;
+}
+
+.Contactos aside p {
+    color: var(--color-texto);
+    font-size: 40px;
+}
+
+.control-video {
+    background-color: var(--color-titulos);
+    color: var(--color-texto2);
+    border: none;
+    border-radius: 10px;
+    padding: 10px 15px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+
+
+/* Pie de página */
+footer {
+    text-align: center;
+    color: var(--color-titulos);
+    font-size: 20px;
+    background-color: var(--color-fondo);
+    border: solid black;
+    padding: 20px;
+}
+
+footer ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+}
+
+footer a {
+    text-decoration: none;
+    color: var(--color-titulos);
+}
+
+footer a:hover {
+    color: var(--color-subtitulos);
+    border-radius: 5px;
+}
+
+@media (max-width: 768px) {
+    .Hamburguesa-menu {
+        display: block;
+    }
+
+    .header nav ul {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        width: auto;
+        box-sizing: border-box;
+        background-color: white;
+        border-top: 1px solid #ddd;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        z-index: 10;
+        margin: 0;
+        padding: 10px 20px;
+        list-style: none;
+    }
+
+    .header nav ul.activo {
+        display: flex;
+    }
+
+     nav ul.activo li {
+        width: 100%;
+    }
+
+  nav ul.activo li a {
+    display: block;
+    padding: 0.75rem 1.5rem;
+    border-bottom: 1px solid #eee;
+    }
+}
+
+.formulario-contacto .form-control:focus,
+.formulario-contacto .form-select:focus {
+    outline: none;
+    border-color: var(--color-titulos);
+    box-shadow: 0 0 8px rgba(103, 62, 19, 0.4);
+    background-color: #fea862b3;
+}
