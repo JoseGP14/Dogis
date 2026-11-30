@@ -54,9 +54,11 @@ function Menu() {
                         <h2 className="card-title">{perro.nombre}</h2>
 
                         <img
+
                             className="card-img-top"
                             src={perro.imagen}
                             alt={`Perro ${perro.nombre}`}
+                            
                         />
 
                         <div className="card-body">
